@@ -1,0 +1,12 @@
+# Example crontab — scheduled task automation
+# Install with: crontab crontab.txt
+# View active jobs with: crontab -l
+
+# Run backup every night at 2:00 AM
+0 2 * * * /home/user/scripts/simple_backup.sh >> /home/user/logs/backup.log 2>&1
+
+# Rotate logs every Sunday at 3:00 AM
+0 3 * * 0 /home/user/scripts/simple_log_rotate.sh >> /home/user/logs/log_rotate.log 2>&1
+
+# Run a system health check every 6 hours
+0 */6 * * * /home/user/scripts/health_check.sh >> /home/user/logs/health_check.log 2>&1

@@ -1,0 +1,9 @@
+[Unit]
+Description=Run system health check script
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/health_check.sh
+StandardOutput=journal
+StandardError=journal
