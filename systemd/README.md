@@ -18,7 +18,7 @@ This demonstrates running one of the existing scripts (`health_check.sh`) as a m
 
 ```bash
 # Copy the script to a standard system location
-sudo cp ../health_check.sh /usr/local/bin/health_check.sh
+sudo cp ../basics/health_check.sh /usr/local/bin/health_check.sh
 sudo chmod +x /usr/local/bin/health_check.sh
 
 # Install the unit files

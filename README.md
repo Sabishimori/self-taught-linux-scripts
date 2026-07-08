@@ -6,17 +6,15 @@ This is a **learning project** — the goal is to demonstrate hands-on practice 
 
 ## Structure
 
-| Folder / File | Covers |
+| Folder | Covers |
 |---|---|
-| `health_check.sh` | Basic system health snapshot (disk, memory, CPU load) |
-| `simple_log_rotate.sh` | Manual log rotation |
-| `simple_backup.sh` | Folder backup into a dated `.tar.gz` |
+| `basics/` | Health check, log rotation, and backup — the foundational scripts |
 | `user-permissions/` | User & group management, file permissions (`chmod`, `chown`, setgid) |
 | `systemd/` | Running a script as a managed `systemd` service + timer (modern cron alternative) |
 | `cron/` | Scheduled task automation via `crontab` |
 | `log-analysis/` | Scanning system logs for failed logins, service failures, disk errors |
 | `resource-monitor/` | Combined CPU/memory/disk snapshot report (`top`, `df`, `du`) |
-| `docs/virtualbox-lab-setup.md` | How the practice lab environment was built and used |
+| `docs/` | Documentation of the practice lab environment (`virtualbox-lab-setup.md`) |
 
 Each folder has its own `README.md` explaining what the script does, why it's built that way, and how to run it.
 
